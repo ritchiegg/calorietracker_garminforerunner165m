@@ -1,0 +1,34 @@
+<layouts>
+
+    <layout id="CalorieGlanceLayout" scope="glance">
+
+        <!-- Title -->
+        <label
+            id="GlanceTitle"
+            x="0"
+            y="22"
+            font="Graphics.FONT_XTINY"
+            color="Graphics.COLOR_WHITE"
+            justification="Graphics.TEXT_JUSTIFY_LEFT" />
+
+        <!-- Calories consumed / goal -->
+        <label
+            id="GlanceCalories"
+            x="0"
+            y="46"
+            font="Graphics.FONT_XTINY"
+            color="Graphics.COLOR_WHITE"
+            justification="Graphics.TEXT_JUSTIFY_LEFT" />
+
+        <!-- Deficit / surplus -->
+        <label
+            id="GlanceBalance"
+            x="150"
+            y="46"
+            font="Graphics.FONT_XTINY"
+            color="Graphics.COLOR_GREEN"
+            justification="Graphics.TEXT_JUSTIFY_LEFT" />
+
+    </layout>
+
+</layouts>

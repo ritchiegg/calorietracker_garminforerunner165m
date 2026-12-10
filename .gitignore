@@ -1,0 +1,8 @@
+# Build output
+bin/
+build/
+
+# Private signing key - never commit
+source/developer_key
+*.der
+*.pem
